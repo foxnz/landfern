@@ -61,7 +61,7 @@ Keep each version of your CV and cover letter, PDF or Word, and link it to the j
 
 ### Prepare with your own AI.
 
-Right-click a job ▸ **Chat About This Job**. Claude Code or Codex opens inside JobSquirrel, signed in as you, with a copy of the ad, your notes and your CV. Ask for a cover letter or interview questions, then use what it writes as the job's cover letter in one click. JobSquirrel sells no AI and sends nothing itself.
+Right-click a job ▸ **Chat About This Job**. Claude Code or Codex opens inside JobSquirrel, signed in as you, with a copy of the ad, your notes and your CV. Ask for a cover letter or interview questions, then use what it writes as the job's cover letter in one click. It also knows how JobSquirrel works: ask it how to set a reminder, and it tells you the steps. JobSquirrel sells no AI and sends nothing itself.
 
 <img src="assets/agent.png" alt="The Agent page for a job: Claude Code and Codex, both signed in, each with Open Chat" width="900">
 
