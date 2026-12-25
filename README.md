@@ -11,13 +11,15 @@
   <p><strong>2. The Chrome extension</strong>, which saves job ads into it:
     <a href="https://github.com/foxnz/landfern/releases/latest/download/JobSquirrel-Chrome-extension.zip"><strong>Download</strong></a>, then drag it into Chrome (<a href="https://jobsquirrel.nz/#extension">how</a>)
   </p>
+  <p>Nothing to install? <a href="https://app.jobsquirrel.nz/"><strong>Use it in your browser</strong></a>, with an account (<a href="https://jobsquirrel.nz/#which">what is different</a>).</p>
   <p>
     <a href="https://jobsquirrel.nz">Website</a> ·
     <a href="https://jobsquirrel.nz/help.html">Help</a> ·
+    <a href="https://jobsquirrel.nz/zh/">中文</a> ·
     <a href="https://jobsquirrel.nz/contact.html">Send feedback</a>
   </p>
   <p><sub>macOS 14 or later · Windows 10 or 11: if it warns you, click More info → Run anyway · Linux, 64-bit Intel or AMD: the .deb for Ubuntu, Debian and Linux Mint, the AppImage for others, with Chrome from google.com/chrome (<a href="https://jobsquirrel.nz/help.html#install">which one?</a>)</sub></p>
-  <img src="assets/board.png" alt="The JobSquirrel board: jobs as cards in columns from Interested to Offer, with the selected job's details at the right" width="900">
+  <img src="assets/board.png" alt="The JobSquirrel board: jobs as cards in columns by status, from Saved and Interested to Offer" width="900">
 </div>
 
 <br>
@@ -43,7 +45,7 @@ Ads come down when the job closes, often just before your interview. Your copy s
 
 ### Track every application.
 
-Drag a card from Applied to Interview. Board, Table or List; status, applied date, follow-up, next step, interview notes and fields of your own.
+Drag a card from Applied to Interview. Board, Table or List; status, applied date, follow-up, next step, interview notes, files and fields of your own.
 
 <img src="assets/organise.gif" alt="Dragging a card from the Applied column to the Interview column changes the job's status" width="900">
 
@@ -75,7 +77,7 @@ On Seek's search results, the jobs you saved carry a label with their status. Tu
 
 Reminders before closing dates and follow-ups · folders, tags and saved filters · several libraries · **Export Backup…** puts a library in one zip · a Trash you can restore from · updates in the app · light and dark · keyboard shortcuts.
 
-**Rest easy.** Your job hunt is your business. It stays on your computer, as plain files in a folder you choose: we can’t see it, and we don’t want to. No account, no ads. Once a day the app asks GitHub for the newest version; GitHub counts these checks, and we see only the daily total. You can turn it off in Settings.
+**Rest easy.** Your job hunt is your business. With the app, it stays on your computer, as plain files in a folder you choose: we can’t see it, and we don’t want to. No account, no ads. Once a day the app asks GitHub for the newest version; GitHub counts these checks, and we see only the daily total. You can turn it off in Settings.
 
 ⭐ If it helps your search, a star helps other job seekers find it.
 
